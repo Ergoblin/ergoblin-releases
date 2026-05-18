@@ -16,5 +16,5 @@ Free to download with a 5-day full trial. $2.99/month after that. Free tier avai
 - [ergoblin.com](https://ergoblin.com)
 - [Privacy Policy](https://ergoblin.com/privacy)
 - [Terms of Use](https://ergoblin.com/terms)
-- Support: ugh@ergoblin.com
+- Support: [ergoblin.com/contact/](https://ergoblin.com/contact/)
 
