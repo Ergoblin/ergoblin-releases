@@ -7,7 +7,7 @@ A crotchety goblin named Ergo lives in your system tray and reminds you to take 
 ## Download
 
 - **macOS**: Download the latest `.dmg` from [Releases](../../releases/latest)
-- **Windows**: [Microsoft Store](https://apps.microsoft.com/detail/9P1XMC6R636P) or download the `.exe` installer from [Releases](../../releases/latest)
+- **Windows**: [Microsoft Store](https://apps.microsoft.com/detail/9p1xmc6r636p) or download the `.exe` installer from [Releases](../../releases/latest)
 
 Free to download with a 5-day full trial. $2.99/month after that. Free tier available.
 
