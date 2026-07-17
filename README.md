@@ -2,7 +2,7 @@
 
 Your body has been trying to tell you something. Now it has help.
 
-A crotchety goblin named Ergo lives in your system tray and reminds you to take care of your body while you work. Seven break categories (eyes, posture, movement, hydration, breathing, mental rest, sleep), three personality modes, and immersive Go Deep guided break sessions.
+A crotchety goblin named Ergo lives in your system tray and reminds you to take care of your body while you work. 7 break categories (eyes, posture, movement, hydration, breathing, mental rest, sleep), 3 personality modes, and immersive Go Deep guided break sessions.
 
 ## Download
 
