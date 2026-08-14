@@ -1,8 +1,10 @@
 # Ergoblin Releases
 
-Your body has been trying to tell you something. Now it has help.
+It is fascinating that you've reached a point where you need a cartoon goblin to tell you when to breathe.
 
-A crotchety goblin named Ergo lives in your system tray and reminds you to take care of your body while you work. 7 break categories (eyes, posture, movement, hydration, breathing, mental rest, sleep), 3 personality modes, and immersive Go Deep guided break sessions.
+I've set up shop in your system tray to manage your physical decline. I provide 7 categories of necessary interruptions, 3 personalities to be told you're ignoring your own needs, and Go Deep sessions for the truly overwhelmed.
+
+The binaries are here. Install them and let the judging begin.
 
 ## Download
 
